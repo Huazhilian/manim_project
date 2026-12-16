@@ -1,9 +1,11 @@
 [project]
-name = "manim-project"
+name = "manimations"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
+description = "Manim Community 动画合集：傅里叶变换演示与有向圆环交错折叠"
 requires-python = ">=3.13"
 dependencies = [
     "manim>=0.20.1",
 ]
+
+[tool.uv]
+package = false

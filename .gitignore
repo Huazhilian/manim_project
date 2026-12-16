@@ -7,7 +7,13 @@ wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv/
+.uv-cache/
 
-# Result
+# Manim 渲染产出（全部忽略）
 media/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
