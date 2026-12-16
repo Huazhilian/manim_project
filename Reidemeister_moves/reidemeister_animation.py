@@ -2,6 +2,10 @@ from __future__ import annotations
 
 import numpy as np
 from manim import *
+from pathlib import Path
+
+# 所有渲染产出统一输出到仓库根目录的 media（而非脚本所在子目录）
+config.media_dir = str(Path(__file__).resolve().parent.parent / "media")
 
 
 N_LOOPS = 5

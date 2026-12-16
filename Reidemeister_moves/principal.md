@@ -4,7 +4,7 @@ Manim Community 动画：一条大圆环逐次生成相邻交错的环瓣，再�
 
 ## 成片与渲染
 
-`media/videos/reidemeister_animation/1080p30/DirectedCircleDeformation.mp4`，1920×1080、30 fps，时长约 29.7 秒。依赖在仓库根目录 `pyproject.toml` / `uv.lock` 声明，用全局 Python 3.13 渲染：
+成片输出到仓库根目录 `media/videos/reidemeister_animation/1080p30/DirectedCircleDeformation.mp4`，1920×1080、30 fps。依赖在仓库根目录 `pyproject.toml` / `uv.lock` 声明，用全局 Python 3.13 渲染：
 
 ```powershell
 python -m manim -qh --fps 30 reidemeister_animation.py DirectedCircleDeformation

@@ -25,16 +25,14 @@ uv sync
 
 ## 渲染
 
-依赖全局 Python 3.13 时，在各子项目目录运行：
+依赖全局 Python 3.13 时，在仓库根目录运行（脚本内已配置输出统一到根目录 `media/`）：
 
 ```powershell
 # 傅里叶变换演示
-cd Fourier_Transform
-python -m manim -qh --fps 30 main.py FourierTransformDemo
+python -m manim -qh --fps 30 Fourier_Transform/fourier_transform.py FourierTransformDemo
 
 # 有向圆环交错与折叠
-cd ..\Reidemeister_moves
-python -m manim -qh --fps 30 reidemeister_animation.py DirectedCircleDeformation
+python -m manim -qh --fps 30 Reidemeister_moves/reidemeister_animation.py DirectedCircleDeformation
 ```
 
-渲染结果输出到各自目录的 `media/`，已被 `.gitignore` 忽略。
+两个脚本都把渲染产出统一写到根目录的 `media/`（如 `media/videos/fourier_transform/`、`media/videos/reidemeister_animation/`）。

@@ -1,6 +1,13 @@
 from manim import *
 import numpy as np
 import os
+from pathlib import Path
+
+# 所有渲染产出统一输出到仓库根目录的 media（而非脚本所在子目录）
+config.media_dir = str(Path(__file__).resolve().parent.parent / "media")
+# 保留分段缓存，避免渲染结束时批量删除临时文件
+config.max_files_cached = -1
+
 
 class FourierTransformDemo(Scene):
     def construct(self):
